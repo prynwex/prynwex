@@ -7,7 +7,7 @@
 <meta name="color-scheme" content="light" />
 <meta name="apple-mobile-web-app-capable" content="yes" />
 <meta name="apple-mobile-web-app-title" content="SWAG." />
-<meta name="description" content="SWAG. — a clean white & blue streetwear board. No images, no cap." />
+<meta name="description" content="SWAG. — a clean white & blue streetwear board with your Pinterest picks. No cap." />
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%23ffffff'/%3E%3Ctext x='50' y='70' font-family='Arial Black,Arial' font-size='52' font-weight='900' fill='%231d4ed8' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -85,6 +85,18 @@
   h2.sec em{font-style:normal;color:var(--volt)}
   .lead{color:var(--dim);max-width:56ch;font-size:16px}
 
+  /* your picks */
+  .picks{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:40px}
+  @media(max-width:760px){.picks{grid-template-columns:1fr}}
+  .pick{position:relative;border-radius:22px;overflow:hidden;border:1px solid var(--line);background:var(--ink2);display:block;min-height:380px}
+  .pick img{width:100%;height:380px;object-fit:cover;transition:transform .7s cubic-bezier(.2,.8,.2,1)}
+  .pick:hover img{transform:scale(1.05)}
+  .pick .pmeta{position:absolute;left:0;right:0;bottom:0;padding:46px 18px 16px;background:linear-gradient(to top,rgba(255,255,255,.94),transparent)}
+  .pick .pmeta .t{font-family:var(--font-display);text-transform:uppercase;font-size:20px;letter-spacing:.02em;color:var(--bone)}
+  .pick .pmeta .s{color:var(--dim);font-size:13px;margin-top:2px}
+  .pick .go{position:absolute;top:12px;right:12px;padding:8px 14px;border-radius:999px;background:var(--volt);color:var(--ink);
+    font-weight:700;font-size:12px;font-family:var(--font-mono);letter-spacing:.08em;text-transform:uppercase}
+
   /* fit rules */
   .rules{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:40px}
   @media(max-width:720px){.rules{grid-template-columns:1fr}}
@@ -144,10 +156,10 @@
 
       <div class="kicker">#swag · white &amp; blue · no cap</div>
       <h1>SWAG<span class="out">.</span></h1>
-      <p class="sub">No old money. No images. No cap. Just clean swag in two colors — <b>white and blue</b>.</p>
+      <p class="sub">No old money. No cap. Just clean swag in <b>white &amp; blue</b> — with the three pins you picked.</p>
       <div class="actions">
-        <a class="btn volt" href="#rules">Fit rules</a>
-        <a class="btn line" href="#quote">The flex</a>
+        <a class="btn volt" href="#picks">Peep your picks</a>
+        <a class="btn line" href="#rules">Fit rules</a>
       </div>
     </section>
 
@@ -155,6 +167,35 @@
     <div class="marquee" aria-hidden="true">
       <div class="track" id="marquee"></div>
     </div>
+
+    <!-- your picks -->
+    <section class="section wrap" id="picks">
+      <div class="reveal">
+        <span class="kicker2">Your picks</span>
+        <h2 class="sec">Pinned <em>by you.</em></h2>
+        <p class="lead">The exact pins you sent — straight from Pinterest, straight to the board.</p>
+      </div>
+      <div class="picks">
+        <a class="pick reveal" href="https://www.pinterest.com/pin/542613455126925539/" target="_blank" rel="noreferrer">
+          <img src="https://i.pinimg.com/736x/94/58/a4/9458a4eb3e77e8b24eb836c20bcf6aa8.jpg" alt="Swag Fit" loading="lazy"
+               onerror="this.style.display='none';this.parentNode.style.background='linear-gradient(135deg,#f2f6fc,#dbeafe)'">
+          <span class="go">Open pin ↗</span>
+          <div class="pmeta"><div class="t">Swag Fit</div><div class="s">pin · 542613455126925539</div></div>
+        </a>
+        <a class="pick reveal" style="transition-delay:.08s" href="https://www.pinterest.com/pin/949907746427847015/" target="_blank" rel="noreferrer">
+          <img src="https://i.pinimg.com/736x/6a/db/ce/6adbcee2a6bc07443155f7e0261eb32b.jpg" alt="Look swag feminino" loading="lazy"
+               onerror="this.style.display='none';this.parentNode.style.background='linear-gradient(135deg,#f2f6fc,#dbeafe)'">
+          <span class="go">Open pin ↗</span>
+          <div class="pmeta"><div class="t">Look swag feminino</div><div class="s">pin · 949907746427847015</div></div>
+        </a>
+        <a class="pick reveal" style="transition-delay:.16s" href="https://www.pinterest.com/pin/2392606049314824/" target="_blank" rel="noreferrer">
+          <img src="https://i.pinimg.com/736x/88/c8/59/88c859cac5a37accdad7ddc47bc0e9e1.jpg" alt="Swaggy outfits winter" loading="lazy"
+               onerror="this.style.display='none';this.parentNode.style.background='linear-gradient(135deg,#f2f6fc,#dbeafe)'">
+          <span class="go">Open pin ↗</span>
+          <div class="pmeta"><div class="t">Swaggy outfits winter</div><div class="s">pin · 2392606049314824</div></div>
+        </a>
+      </div>
+    </section>
 
     <!-- fit rules -->
     <section class="section wrap" id="rules">
@@ -199,6 +240,7 @@
 
   <nav class="bottomnav" id="bottomnav" aria-label="Navigation">
     <button data-scroll="top" class="active">Top</button>
+    <button data-scroll="picks">Picks</button>
     <button data-scroll="rules">Fit rules</button>
     <button data-scroll="quote">Flex</button>
   </nav>
@@ -210,7 +252,7 @@
   var reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   /* ---- marquee ---- */
-  var words = ['SWAG','BAGGY','NO CAP','FITS','WHITE','BLUE','FLEX'];
+  var words = ['SWAG','BAGGY','NO CAP','PINS','WHITE','BLUE','FLEX'];
   var track = d.getElementById('marquee');
   var mhtml = '';
   for (var r = 0; r < 2; r++) {
@@ -248,7 +290,7 @@
   var spy = new IntersectionObserver(function (entries) {
     entries.forEach(function (e) { if (e.isIntersecting) setActive(e.target.id); });
   }, { rootMargin: '-40% 0px -55% 0px' });
-  ['rules', 'quote'].forEach(function (id) {
+  ['picks', 'rules', 'quote'].forEach(function (id) {
     var el = d.getElementById(id);
     if (el) spy.observe(el);
   });
