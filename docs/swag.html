@@ -96,6 +96,9 @@
   .pick .pmeta .s{color:var(--dim);font-size:13px;margin-top:2px}
   .pick .go{position:absolute;top:12px;right:12px;padding:8px 14px;border-radius:999px;background:var(--volt);color:var(--ink);
     font-weight:700;font-size:12px;font-family:var(--font-mono);letter-spacing:.08em;text-transform:uppercase}
+  .pick.fallback{background:linear-gradient(135deg,#f2f6fc,#dbeafe)}
+  .pick.fallback::before{content:attr(data-name);position:absolute;inset:0;display:grid;place-items:center;
+    font-family:var(--font-display);text-transform:uppercase;letter-spacing:.04em;font-size:22px;color:var(--volt);opacity:.55}
 
   /* fit rules */
   .rules{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:40px}
@@ -176,21 +179,24 @@
         <p class="lead">The exact pins you sent — straight from Pinterest, straight to the board.</p>
       </div>
       <div class="picks">
-        <a class="pick reveal" href="https://www.pinterest.com/pin/542613455126925539/" target="_blank" rel="noreferrer">
-          <img src="https://i.pinimg.com/736x/94/58/a4/9458a4eb3e77e8b24eb836c20bcf6aa8.jpg" alt="Swag Fit" loading="lazy"
-               onerror="this.style.display='none';this.parentNode.style.background='linear-gradient(135deg,#f2f6fc,#dbeafe)'">
+        <a class="pick reveal" data-name="Swag Fit" href="https://www.pinterest.com/pin/542613455126925539/" target="_blank" rel="noreferrer">
+          <img src="https://images.weserv.nl/?url=i.pinimg.com%2F736x%2F94%2F58%2Fa4%2F9458a4eb3e77e8b24eb836c20bcf6aa8.jpg" alt="Swag Fit" loading="lazy" referrerpolicy="no-referrer" crossorigin="anonymous"
+               data-direct="https://i.pinimg.com/736x/94/58/a4/9458a4eb3e77e8b24eb836c20bcf6aa8.jpg"
+               onerror="if(!this.dataset.tried){this.dataset.tried='1';this.src=this.dataset.direct;}else{this.style.display='none';this.parentNode.classList.add('fallback');}">
           <span class="go">Open pin ↗</span>
           <div class="pmeta"><div class="t">Swag Fit</div><div class="s">pin · 542613455126925539</div></div>
         </a>
-        <a class="pick reveal" style="transition-delay:.08s" href="https://www.pinterest.com/pin/949907746427847015/" target="_blank" rel="noreferrer">
-          <img src="https://i.pinimg.com/736x/6a/db/ce/6adbcee2a6bc07443155f7e0261eb32b.jpg" alt="Look swag feminino" loading="lazy"
-               onerror="this.style.display='none';this.parentNode.style.background='linear-gradient(135deg,#f2f6fc,#dbeafe)'">
+        <a class="pick reveal" style="transition-delay:.08s" data-name="Look swag feminino" href="https://www.pinterest.com/pin/949907746427847015/" target="_blank" rel="noreferrer">
+          <img src="https://images.weserv.nl/?url=i.pinimg.com%2F736x%2F6a%2Fdb%2Fce%2F6adbcee2a6bc07443155f7e0261eb32b.jpg" alt="Look swag feminino" loading="lazy" referrerpolicy="no-referrer" crossorigin="anonymous"
+               data-direct="https://i.pinimg.com/736x/6a/db/ce/6adbcee2a6bc07443155f7e0261eb32b.jpg"
+               onerror="if(!this.dataset.tried){this.dataset.tried='1';this.src=this.dataset.direct;}else{this.style.display='none';this.parentNode.classList.add('fallback');}">
           <span class="go">Open pin ↗</span>
           <div class="pmeta"><div class="t">Look swag feminino</div><div class="s">pin · 949907746427847015</div></div>
         </a>
-        <a class="pick reveal" style="transition-delay:.16s" href="https://www.pinterest.com/pin/2392606049314824/" target="_blank" rel="noreferrer">
-          <img src="https://i.pinimg.com/736x/88/c8/59/88c859cac5a37accdad7ddc47bc0e9e1.jpg" alt="Swaggy outfits winter" loading="lazy"
-               onerror="this.style.display='none';this.parentNode.style.background='linear-gradient(135deg,#f2f6fc,#dbeafe)'">
+        <a class="pick reveal" style="transition-delay:.16s" data-name="Swaggy outfits winter" href="https://www.pinterest.com/pin/2392606049314824/" target="_blank" rel="noreferrer">
+          <img src="https://images.weserv.nl/?url=i.pinimg.com%2F736x%2F88%2Fc8%2F59%2F88c859cac5a37accdad7ddc47bc0e9e1.jpg" alt="Swaggy outfits winter" loading="lazy" referrerpolicy="no-referrer" crossorigin="anonymous"
+               data-direct="https://i.pinimg.com/736x/88/c8/59/88c859cac5a37accdad7ddc47bc0e9e1.jpg"
+               onerror="if(!this.dataset.tried){this.dataset.tried='1';this.src=this.dataset.direct;}else{this.style.display='none';this.parentNode.classList.add('fallback');}">
           <span class="go">Open pin ↗</span>
           <div class="pmeta"><div class="t">Swaggy outfits winter</div><div class="s">pin · 2392606049314824</div></div>
         </a>
