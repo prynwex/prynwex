@@ -3,20 +3,20 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-<meta name="theme-color" content="#0b0b0c" />
-<meta name="color-scheme" content="dark" />
+<meta name="theme-color" content="#ffffff" />
+<meta name="color-scheme" content="light" />
 <meta name="apple-mobile-web-app-capable" content="yes" />
 <meta name="apple-mobile-web-app-title" content="SWAG." />
-<meta name="description" content="SWAG. — a #swag streetwear board. Your pins, straight from Pinterest. No cap." />
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%230b0b0c'/%3E%3Ctext x='50' y='70' font-family='Arial Black,Arial' font-size='52' font-weight='900' fill='%23c8ff2e' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E" />
+<meta name="description" content="SWAG. — a clean white & blue streetwear board. No images, no cap." />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%23ffffff'/%3E%3Ctext x='50' y='70' font-family='Arial Black,Arial' font-size='52' font-weight='900' fill='%231d4ed8' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
 <title>SWAG. — fit check</title>
 <style>
   :root{
-    --ink:#0b0b0c; --ink2:#141416; --bone:#f1f0ec; --dim:#8a8a8a;
-    --volt:#c8ff2e; --red:#ff2e2e; --line:rgba(241,240,236,.12);
+    --ink:#ffffff; --ink2:#f2f6fc; --bone:#0a1f44; --dim:#5c6c8f;
+    --volt:#1d4ed8; --line:rgba(10,31,68,.14);
     --font-display:'Anton',Impact,'Arial Black',sans-serif;
     --font-body:'Space Grotesk',system-ui,sans-serif;
     --font-mono:'JetBrains Mono',ui-monospace,monospace;
@@ -31,45 +31,40 @@
   }
   ::selection{background:var(--volt); color:var(--ink)}
   a{color:inherit;text-decoration:none}
-  img{display:block;max-width:100%}
   button{font-family:inherit;border:none;background:none;color:inherit;cursor:pointer}
-
-  /* grain */
-  .grain{position:fixed;inset:0;z-index:60;pointer-events:none;opacity:.07;mix-blend-mode:overlay;
-    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
 
   .wrap{max-width:1160px;margin-inline:auto;padding:0 clamp(18px,4vw,36px)}
 
   /* top bar */
   .topbar{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;align-items:center;justify-content:space-between;
-    padding:16px clamp(18px,4vw,36px);background:linear-gradient(to bottom,rgba(11,11,12,.9),transparent)}
+    padding:16px clamp(18px,4vw,36px);background:linear-gradient(to bottom,rgba(255,255,255,.92),transparent)}
   .logo{font-family:var(--font-display);font-size:24px;letter-spacing:.02em;line-height:1}
   .logo b{color:var(--volt)}
   .chip{display:inline-flex;align-items:center;gap:8px;font-family:var(--font-mono);font-size:11px;letter-spacing:.18em;
-    text-transform:uppercase;color:var(--bone);border:1px solid var(--line);background:rgba(20,20,22,.7);
+    text-transform:uppercase;color:var(--bone);border:1px solid var(--line);background:rgba(255,255,255,.75);
     backdrop-filter:blur(8px);padding:8px 14px;border-radius:999px}
   .chip .dot{width:7px;height:7px;border-radius:50%;background:var(--volt);box-shadow:0 0 10px var(--volt)}
 
   /* hero */
   .hero{position:relative;min-height:100vh;display:flex;flex-direction:column;justify-content:center;padding-top:90px;padding-bottom:40px;overflow:hidden}
   .hero .flash{position:absolute;inset:0;z-index:-1;background:
-    radial-gradient(90% 60% at 80% 0%, rgba(200,255,46,.10), transparent 60%),
-    radial-gradient(70% 50% at 0% 90%, rgba(255,46,46,.08), transparent 55%)}
+    radial-gradient(90% 60% at 80% 0%, rgba(29,78,216,.08), transparent 60%),
+    radial-gradient(70% 50% at 0% 90%, rgba(29,78,216,.06), transparent 55%)}
   .hero .sticker{position:absolute;font-family:var(--font-mono);font-weight:700;letter-spacing:.1em;text-transform:uppercase;
-    border:2px solid currentColor;padding:6px 12px;border-radius:8px;font-size:12px;box-shadow:4px 4px 0 rgba(0,0,0,.4)}
+    border:2px solid currentColor;padding:6px 12px;border-radius:8px;font-size:12px;box-shadow:4px 4px 0 rgba(10,31,68,.12)}
   .hero .sticker.s1{top:20%;right:6%;color:var(--volt);transform:rotate(8deg)}
-  .hero .sticker.s2{top:64%;right:12%;color:var(--red);transform:rotate(-6deg)}
+  .hero .sticker.s2{top:64%;right:12%;color:var(--volt);transform:rotate(-6deg)}
   .hero .kicker{font-family:var(--font-mono);font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--volt);margin-bottom:18px}
   .hero h1{font-family:var(--font-display);font-size:clamp(84px,22vw,240px);line-height:.82;letter-spacing:-.01em;color:var(--bone);
-    text-shadow:0 0 60px rgba(200,255,46,.15)}
+    text-shadow:0 0 60px rgba(29,78,216,.12)}
   .hero h1 .out{color:transparent;-webkit-text-stroke:2px var(--bone);text-shadow:none}
   .hero .sub{max-width:48ch;font-size:clamp(16px,2.6vw,21px);color:var(--dim);margin-top:22px}
   .hero .sub b{color:var(--bone);font-weight:600}
   .hero .actions{display:flex;gap:14px;margin-top:34px;flex-wrap:wrap}
   .btn{display:inline-flex;align-items:center;gap:10px;padding:16px 30px;border-radius:999px;font-weight:700;font-size:16px;
     letter-spacing:.02em;text-transform:uppercase;transition:transform .2s cubic-bezier(.2,.8,.2,1), box-shadow .3s, background .3s}
-  .btn.volt{background:var(--volt);color:var(--ink);box-shadow:0 12px 34px rgba(200,255,46,.3)}
-  .btn.volt:hover{transform:translateY(-2px);box-shadow:0 18px 44px rgba(200,255,46,.42)}
+  .btn.volt{background:var(--volt);color:var(--ink);box-shadow:0 12px 34px rgba(29,78,216,.3)}
+  .btn.volt:hover{transform:translateY(-2px);box-shadow:0 18px 44px rgba(29,78,216,.42)}
   .btn.line{border:1.5px solid var(--bone);color:var(--bone)}
   .btn.line:hover{background:var(--bone);color:var(--ink)}
   .btn:active{transform:scale(.96)}
@@ -89,18 +84,6 @@
   h2.sec{font-family:var(--font-display);font-size:clamp(38px,7vw,76px);line-height:.92;letter-spacing:.01em;text-transform:uppercase;margin:14px 0 10px}
   h2.sec em{font-style:normal;color:var(--volt)}
   .lead{color:var(--dim);max-width:56ch;font-size:16px}
-
-  /* your picks */
-  .picks{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:40px}
-  @media(max-width:760px){.picks{grid-template-columns:1fr}}
-  .pick{position:relative;border-radius:22px;overflow:hidden;border:1px solid var(--line);background:var(--ink2);display:block;min-height:380px}
-  .pick img{width:100%;height:380px;object-fit:cover;transition:transform .7s cubic-bezier(.2,.8,.2,1)}
-  .pick:hover img{transform:scale(1.05)}
-  .pick .pmeta{position:absolute;left:0;right:0;bottom:0;padding:46px 18px 16px;background:linear-gradient(to top,rgba(11,11,12,.94),transparent)}
-  .pick .pmeta .t{font-family:var(--font-display);text-transform:uppercase;font-size:20px;letter-spacing:.02em;color:var(--bone)}
-  .pick .pmeta .s{color:var(--dim);font-size:13px;margin-top:2px}
-  .pick .go{position:absolute;top:12px;right:12px;padding:8px 14px;border-radius:999px;background:var(--volt);color:var(--ink);
-    font-weight:700;font-size:12px;font-family:var(--font-mono);letter-spacing:.08em;text-transform:uppercase}
 
   /* fit rules */
   .rules{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:40px}
@@ -124,12 +107,12 @@
   .footer .f-logo{font-family:var(--font-display);font-size:40px;color:var(--bone)}
   .footer .f-logo b{color:var(--volt)}
   .footer p{color:var(--dim);font-size:14px;margin-top:10px}
-  .footer a.u{color:var(--volt);font-weight:600;border-bottom:1px solid rgba(200,255,46,.35);transition:border-color .3s}
+  .footer a.u{color:var(--volt);font-weight:600;border-bottom:1px solid rgba(29,78,216,.35);transition:border-color .3s}
   .footer a.u:hover{border-color:var(--volt)}
 
   /* bottom nav */
   .bottomnav{position:fixed;left:50%;bottom:calc(16px + env(safe-area-inset-bottom));transform:translateX(-50%);z-index:55;
-    display:flex;gap:6px;padding:8px;border-radius:999px;border:1px solid var(--line);background:rgba(20,20,22,.8);
+    display:flex;gap:6px;padding:8px;border-radius:999px;border:1px solid var(--line);background:rgba(255,255,255,.85);
     backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
   .bottomnav button{font-family:var(--font-mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim);
     padding:10px 16px;border-radius:999px;transition:background .25s, color .25s}
@@ -146,7 +129,6 @@
 </style>
 </head>
 <body>
-  <div class="grain" aria-hidden="true"></div>
 
   <header class="topbar">
     <div class="logo">SWAG<b>.</b></div>
@@ -160,12 +142,12 @@
       <span class="sticker s1" aria-hidden="true">NO CAP ✓</span>
       <span class="sticker s2" aria-hidden="true">100% SWAG</span>
 
-      <div class="kicker">#swag · your picks · pins from pinterest</div>
+      <div class="kicker">#swag · white &amp; blue · no cap</div>
       <h1>SWAG<span class="out">.</span></h1>
-      <p class="sub">No old money. No cap. Just <b>the pins you picked</b> — saved straight from Pinterest, oversized, loud and real.</p>
+      <p class="sub">No old money. No images. No cap. Just clean swag in two colors — <b>white and blue</b>.</p>
       <div class="actions">
-        <a class="btn volt" href="#picks">Peep your picks</a>
-        <a class="btn line" href="#rules">Fit rules</a>
+        <a class="btn volt" href="#rules">Fit rules</a>
+        <a class="btn line" href="#quote">The flex</a>
       </div>
     </section>
 
@@ -173,35 +155,6 @@
     <div class="marquee" aria-hidden="true">
       <div class="track" id="marquee"></div>
     </div>
-
-    <!-- your picks -->
-    <section class="section wrap" id="picks">
-      <div class="reveal">
-        <span class="kicker2">Your picks</span>
-        <h2 class="sec">Pinned <em>by you.</em></h2>
-        <p class="lead">The exact pins you sent — straight from Pinterest, straight to the board.</p>
-      </div>
-      <div class="picks">
-        <a class="pick reveal" href="https://www.pinterest.com/pin/542613455126925539/" target="_blank" rel="noreferrer">
-          <img src="https://i.pinimg.com/736x/94/58/a4/9458a4eb3e77e8b24eb836c20bcf6aa8.jpg" alt="Swag Fit" loading="lazy"
-               onerror="this.style.display='none';this.parentNode.style.background='linear-gradient(135deg,#141416,#202023)'">
-          <span class="go">Open pin ↗</span>
-          <div class="pmeta"><div class="t">Swag Fit</div><div class="s">pin · 542613455126925539</div></div>
-        </a>
-        <a class="pick reveal" style="transition-delay:.08s" href="https://www.pinterest.com/pin/949907746427847015/" target="_blank" rel="noreferrer">
-          <img src="https://i.pinimg.com/736x/6a/db/ce/6adbcee2a6bc07443155f7e0261eb32b.jpg" alt="Look swag feminino" loading="lazy"
-               onerror="this.style.display='none';this.parentNode.style.background='linear-gradient(135deg,#141416,#202023)'">
-          <span class="go">Open pin ↗</span>
-          <div class="pmeta"><div class="t">Look swag feminino</div><div class="s">pin · 949907746427847015</div></div>
-        </a>
-        <a class="pick reveal" style="transition-delay:.16s" href="https://www.pinterest.com/pin/2392606049314824/" target="_blank" rel="noreferrer">
-          <img src="https://i.pinimg.com/736x/88/c8/59/88c859cac5a37accdad7ddc47bc0e9e1.jpg" alt="Swaggy outfits winter" loading="lazy"
-               onerror="this.style.display='none';this.parentNode.style.background='linear-gradient(135deg,#141416,#202023)'">
-          <span class="go">Open pin ↗</span>
-          <div class="pmeta"><div class="t">Swaggy outfits winter</div><div class="s">pin · 2392606049314824</div></div>
-        </a>
-      </div>
-    </section>
 
     <!-- fit rules -->
     <section class="section wrap" id="rules">
@@ -233,20 +186,19 @@
     <section class="quote" id="quote">
       <div class="reveal">
         <blockquote>It's not an outfit —<br>it's a <em>flex</em>.</blockquote>
-        <cite>— swag era, pinterest</cite>
+        <cite>— swag era</cite>
       </div>
     </section>
   </main>
 
   <footer class="footer">
     <div class="f-logo">SWAG<b>.</b></div>
-    <p>fits pulled from <a class="u" href="https://www.pinterest.com/search/pins/?q=swag%20outfit" target="_blank" rel="noreferrer">Pinterest</a> · #swag streetwear</p>
+    <p>white &amp; blue · #swag streetwear · no cap</p>
     <p style="margin-top:16px">more PRYNWEЯ → <a class="u" href="https://htmlpreview.github.io/?https://github.com/prynwex/prynwex/blob/arena/01a03cd3-prynwex/docs/index.html" target="_blank" rel="noreferrer">neon site</a> · <a class="u" href="https://htmlpreview.github.io/?https://github.com/prynwex/prynwex/blob/arena/01a03cd3-prynwex/docs/crema.html" target="_blank" rel="noreferrer">crema</a></p>
   </footer>
 
   <nav class="bottomnav" id="bottomnav" aria-label="Navigation">
     <button data-scroll="top" class="active">Top</button>
-    <button data-scroll="picks">Picks</button>
     <button data-scroll="rules">Fit rules</button>
     <button data-scroll="quote">Flex</button>
   </nav>
@@ -258,7 +210,7 @@
   var reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   /* ---- marquee ---- */
-  var words = ['SWAG','BAGGY','NO CAP','FITS','PINS','STREETWEAR','FLEX'];
+  var words = ['SWAG','BAGGY','NO CAP','FITS','WHITE','BLUE','FLEX'];
   var track = d.getElementById('marquee');
   var mhtml = '';
   for (var r = 0; r < 2; r++) {
@@ -296,7 +248,7 @@
   var spy = new IntersectionObserver(function (entries) {
     entries.forEach(function (e) { if (e.isIntersecting) setActive(e.target.id); });
   }, { rootMargin: '-40% 0px -55% 0px' });
-  ['picks', 'rules', 'quote'].forEach(function (id) {
+  ['rules', 'quote'].forEach(function (id) {
     var el = d.getElementById(id);
     if (el) spy.observe(el);
   });
