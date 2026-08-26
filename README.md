@@ -14,4 +14,8 @@ Jonli sayt (har doim ishlaydi):
 
 ➡️ https://htmlpreview.github.io/?https://github.com/prynwex/prynwex/blob/arena/01a03cd3-prynwex/docs/game.html
 
-Manba: [`docs/index.html`](docs/index.html) (sayt) · [`docs/game.html`](docs/game.html) (o‘yin) — bitta fayl, React Bits effektlari + Backgrounds Supply fonlari.
+### 🤍 crema — minimal sayt (oq & jigarrang, iOS 26 uslubi)
+
+➡️ https://htmlpreview.github.io/?https://github.com/prynwex/prynwex/blob/arena/01a03cd3-prynwex/docs/crema.html
+
+Manba: [`docs/index.html`](docs/index.html) (neon sayt) · [`docs/game.html`](docs/game.html) (o‘yin) · [`docs/crema.html`](docs/crema.html) (minimal sayt).
