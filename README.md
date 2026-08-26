@@ -18,4 +18,8 @@ Jonli sayt (har doim ishlaydi):
 
 ➡️ https://htmlpreview.github.io/?https://github.com/prynwex/prynwex/blob/arena/01a03cd3-prynwex/docs/crema.html
 
-Manba: [`docs/index.html`](docs/index.html) (neon sayt) · [`docs/game.html`](docs/game.html) (o‘yin) · [`docs/crema.html`](docs/crema.html) (minimal sayt).
+### ⚡ SWAG. — #swag streetwear fit board (Pinterest)
+
+➡️ https://htmlpreview.github.io/?https://github.com/prynwex/prynwex/blob/arena/01a03cd3-prynwex/docs/swag.html
+
+Manba: [`docs/index.html`](docs/index.html) (neon sayt) · [`docs/game.html`](docs/game.html) (o‘yin) · [`docs/crema.html`](docs/crema.html) (minimal sayt) · [`docs/swag.html`](docs/swag.html) (#swag sayt).
