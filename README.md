@@ -10,4 +10,8 @@ Jonli sayt (har doim ishlaydi):
 
 ➡️ https://htmlpreview.github.io/?https://github.com/prynwex/prynwex/blob/arena/01a03cd3-prynwex/docs/index.html
 
-Manba: [`docs/index.html`](docs/index.html) — bitta fayl, React Bits effektlari + Backgrounds Supply fonlari.
+### 🎮 NEON DASH — o‘yin
+
+➡️ https://htmlpreview.github.io/?https://github.com/prynwex/prynwex/blob/arena/01a03cd3-prynwex/docs/game.html
+
+Manba: [`docs/index.html`](docs/index.html) (sayt) · [`docs/game.html`](docs/game.html) (o‘yin) — bitta fayl, React Bits effektlari + Backgrounds Supply fonlari.
