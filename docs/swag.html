@@ -110,6 +110,18 @@
   .pin .tag{position:absolute;left:10px;top:10px;font-family:var(--font-mono);font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;
     color:var(--ink);background:var(--volt);padding:4px 9px;border-radius:6px;font-weight:700}
 
+  /* your picks */
+  .picks{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:40px}
+  @media(max-width:760px){.picks{grid-template-columns:1fr}}
+  .pick{position:relative;border-radius:22px;overflow:hidden;border:1px solid var(--line);background:var(--ink2);display:block;min-height:380px}
+  .pick img{width:100%;height:380px;object-fit:cover;transition:transform .7s cubic-bezier(.2,.8,.2,1)}
+  .pick:hover img{transform:scale(1.05)}
+  .pick .pmeta{position:absolute;left:0;right:0;bottom:0;padding:46px 18px 16px;background:linear-gradient(to top,rgba(11,11,12,.94),transparent)}
+  .pick .pmeta .t{font-family:var(--font-display);text-transform:uppercase;font-size:20px;letter-spacing:.02em;color:var(--bone)}
+  .pick .pmeta .s{color:var(--dim);font-size:13px;margin-top:2px}
+  .pick .go{position:absolute;top:12px;right:12px;padding:8px 14px;border-radius:999px;background:var(--volt);color:var(--ink);
+    font-weight:700;font-size:12px;font-family:var(--font-mono);letter-spacing:.08em;text-transform:uppercase}
+
   /* fit rules */
   .rules{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:40px}
   @media(max-width:720px){.rules{grid-template-columns:1fr}}
@@ -182,6 +194,35 @@
       <div class="track" id="marquee"></div>
     </div>
 
+    <!-- your picks -->
+    <section class="section wrap" id="picks">
+      <div class="reveal">
+        <span class="kicker2">Your picks</span>
+        <h2 class="sec">Pinned <em>by you.</em></h2>
+        <p class="lead">The exact pins you sent — straight from Pinterest, straight to the board.</p>
+      </div>
+      <div class="picks">
+        <a class="pick reveal" href="https://www.pinterest.com/pin/542613455126925539/" target="_blank" rel="noreferrer">
+          <img src="https://i.pinimg.com/736x/94/58/a4/9458a4eb3e77e8b24eb836c20bcf6aa8.jpg" alt="Swag Fit" loading="lazy"
+               onerror="this.style.display='none';this.parentNode.style.background='linear-gradient(135deg,#141416,#202023)'">
+          <span class="go">Open pin ↗</span>
+          <div class="pmeta"><div class="t">Swag Fit</div><div class="s">pin · 542613455126925539</div></div>
+        </a>
+        <a class="pick reveal" style="transition-delay:.08s" href="https://www.pinterest.com/pin/949907746427847015/" target="_blank" rel="noreferrer">
+          <img src="https://i.pinimg.com/736x/6a/db/ce/6adbcee2a6bc07443155f7e0261eb32b.jpg" alt="Look swag feminino" loading="lazy"
+               onerror="this.style.display='none';this.parentNode.style.background='linear-gradient(135deg,#141416,#202023)'">
+          <span class="go">Open pin ↗</span>
+          <div class="pmeta"><div class="t">Look swag feminino</div><div class="s">pin · 949907746427847015</div></div>
+        </a>
+        <a class="pick reveal" style="transition-delay:.16s" href="https://www.pinterest.com/pin/2392606049314824/" target="_blank" rel="noreferrer">
+          <img src="https://i.pinimg.com/736x/88/c8/59/88c859cac5a37accdad7ddc47bc0e9e1.jpg" alt="Swaggy outfits winter" loading="lazy"
+               onerror="this.style.display='none';this.parentNode.style.background='linear-gradient(135deg,#141416,#202023)'">
+          <span class="go">Open pin ↗</span>
+          <div class="pmeta"><div class="t">Swaggy outfits winter</div><div class="s">pin · 2392606049314824</div></div>
+        </a>
+      </div>
+    </section>
+
     <!-- the drop -->
     <section class="section wrap" id="drop">
       <div class="reveal">
@@ -235,6 +276,7 @@
 
   <nav class="bottomnav" id="bottomnav" aria-label="Navigation">
     <button data-scroll="top" class="active">Top</button>
+    <button data-scroll="picks">Picks</button>
     <button data-scroll="drop">The drop</button>
     <button data-scroll="rules">Fit rules</button>
     <button data-scroll="quote">Flex</button>
@@ -312,7 +354,7 @@
   var spy = new IntersectionObserver(function (entries) {
     entries.forEach(function (e) { if (e.isIntersecting) setActive(e.target.id); });
   }, { rootMargin: '-40% 0px -55% 0px' });
-  ['drop', 'rules', 'quote'].forEach(function (id) {
+  ['picks', 'drop', 'rules', 'quote'].forEach(function (id) {
     var el = d.getElementById(id);
     if (el) spy.observe(el);
   });
